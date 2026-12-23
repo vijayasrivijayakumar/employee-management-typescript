@@ -1,0 +1,14 @@
+{
+  "name": "employee-management",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Employee Management System built with HTML, CSS and TypeScript",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "start": "tsc && npx --yes http-server . -c-1 -o"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
